@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.card {
+  width: 300px;
+  margin: 20px auto;
+  background-color: #fff;
+  box-shadow: 0 0 10px #ccc;
+  padding: 20px;
+  text-align: left;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-price {
+  font-size: 18px;
+  color: green;
+  margin-bottom: 15px;
+}
+
+.card-features {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.card-features li {
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.card-button {
+  background: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.card-button:hover {
+  background: darkblue;
+}
+</style>
+</head>
+<body>
+
+<!-- Composant Card réutilisable -->
+<div class="card">
+  <h2 class="card-title">Forfait de base</h2>
+  <p class="card-price">9,99 $/mois</p>
+  <ul class="card-features">
+    <li>1 Go de stockage</li>
+    <li>Assistance de base</li>
+    <li>Toutes les fonctionnalités principales</li>
+  </ul>
+  <button class="card-button">Démarrer l'essai</button>
+</div>
+
+</body>
+</html>
